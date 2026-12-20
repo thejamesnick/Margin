@@ -20,7 +20,7 @@ Margin is a native Markdown reader and editor for macOS. It opens documents in a
 
 ## Build and run
 
-You will need a Mac and Xcode. Xcode resolves the Swift Markdown dependency through Swift Package Manager.
+You will need a Mac and Xcode. Xcode resolves the Swift Markdown dependency through Swift Package Manager. The project currently targets macOS 27.3.
 
 **1. Get the source.** Clone or download this repository.
 
